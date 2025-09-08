@@ -1,0 +1,291 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Cairo:wght@200..1000&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+
+body {
+    font-family: Almarai;
+    background-color: #eee;
+}
+a {
+    text-decoration: none;
+    
+}
+.header {
+    background-color: white;
+    box-shadow: 3px 3px 3px #f3f1f147;
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+.logo {
+    width: 250px;
+    text-align: center;
+    border-left: 1px solid #f6f6f6;
+}
+.logo a {
+    font-size: 20px;
+    color: black;
+    font-weight: bold;
+}
+.left-header  .icons a i,
+.left-header .icons a {
+  color: #090808 !important;
+}
+
+.left-header .icons a:hover i,
+.left-header .icons a:hover {
+  color: #bab4b4 !important;
+}
+
+#sidebar-toggle{
+   color: #504e4e !important;
+}
+#sidebar-toggle:hover{
+   color: #bab4b4 !important;
+}
+
+ .sidebar {
+    width: 250px;
+    background-color: #141212;
+    height: 100vh;
+    position: fixed;
+    overflow: hidden;
+    transition: 0.3s;
+    overflow-y: auto;
+    top: 60px;
+    height: calc(100vh - 60px);
+} 
+ 
+
+.content {
+    height: 100vh;
+    margin-right: 250px;
+    margin-top: 58px;
+    transition: 0.3s;
+}
+@media(max-width:767px) {
+    .sidebar {
+        width: 0;
+    }
+    .content {
+        margin-right: 0;
+    }
+}
+.avatar img {
+    width: 40px;
+    border-radius: 50%;
+    border: 1px solid #f5f3f3;
+}
+.icons,
+.active-users {
+    font-size: 20px;
+    color: rgb(214, 210, 210);
+}
+.left-header  .icons a i,
+.left-header .icons a,
+left-header .icons 
+ {
+  color: #dcd8d8 !important;
+}
+
+.left-header .icons a:hover i,
+.left-header .icons a:hover {
+  color: #776a6a !important;
+}
+
+#sidebar-toggle{
+   color: #a7a4a4 !important;
+}
+#sidebar-toggle:hover{
+   color: #938f8f !important;
+}
+
+.profile {
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.profile img {
+    border-radius: 50%;
+    border: 1px solid #ccc;
+    padding: 2px;
+}
+.profile h3 {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.ul-sidebar {
+    margin-left: 10px;
+    padding-right: 10px;
+}
+.ul-sidebar li {
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 5px;
+}
+.active {
+    background-color: rgba(87, 83, 83, 0.756);
+}
+.ul-sidebar li:hover {
+    cursor: pointer;
+    background-color: rgba(87, 83, 83, 0.756);
+    padding: 5px;
+    border-radius: 5px;
+}
+.ul-sidebar li a,
+.ul-sidebar li i {
+    color: white;
+}
+/* الدائرة الذي فوق الجرس */
+.bell::after {
+    position: absolute;
+    content: "5";
+    background-color: red;
+    width: 13px;
+    height: 10px;
+    border-radius: 50%;
+    color: white;
+    font-size: 7px;
+    top: 2px;
+    right: -1px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/* تنسيق الكروت */
+.stat {
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.stat-green {
+    background-image: linear-gradient(to right, #43e97b 0%, #38f9d7 100%);
+}
+.stat-red {
+    background-image: linear-gradient(120deg, #a6c0fe 0%, #f68084 100%);
+}
+.stat-blue {
+    background-image: linear-gradient(to top, #30cfd0 0%, #330867 100%);
+}
+.stat-yellow {
+    background-image: linear-gradient(to top, #e14fad 0%, #f9d423 100%);
+}
+.stat h3 {
+    color: white;
+    font-family: Almarai;
+    font-size: 20px;
+    font-weight: bold;
+}
+.stat h4 {
+    color: white;
+    font-family: Almarai;
+    font-size: 18px;
+    font-weight: bold;
+}
+/* تنسيق المخططات */
+#chart1, #chart {
+    height: 370px;
+}
+
+
+/* =============================== */
+/* تنسيقات صفحة تسجيل الدخول */
+/* =============================== */
+.login-box {
+    max-width: 400px;
+    margin: 80px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.login-box h2 {
+    margin-bottom: 25px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.login-box a {
+    text-decoration: none;
+    color: #6c757d;
+    font-size: 14px;
+}
+
+.login-box a:hover {
+    color: #495057;
+}
+
+.login-box .form-label {
+    font-weight: bold;
+    color: #333;
+}
+
+.login-box .btn-primary {
+    background-color: #0d6efd;
+    border: none;
+}
+
+.login-box .btn-primary:hover {
+    background-color: #0b5ed7;
+}
+
+/* message-container */
+.message-container{
+    cursor: pointer;
+}
+.messages-container li a{
+    color: #0b5ed7;
+}
+/* messages-area */
+.messages-area{
+    background-color: white;
+    color: #090808;
+    width: 300px;
+    top: 50px;
+    left: -30px;
+    /* padding: 10px; */
+    border-radius: 5px;
+    border-bottom: 1px solid blue;
+    overflow: hidden;
+    display: none;
+} 
+
+
+.messages-area li{
+padding: 10px;
+box-shadow: 1px solid #252525;
+cursor: pointer;
+}
+.messages-area li:hover{
+    background-color: #f6f5f5;
+}
+.messages-header{
+    background-color: rgb(82, 82, 241);
+    width: 100%;
+    height:50px;
+    display: flex;
+    justify-content: center;
+}
+.messages-header h3{
+    color: white;
+    font-size: 22px;
+    
+
+}
+.item-menu-left {
+    align-items: center;
+}
+.item-menu-left img{
+width: 50px;
+border-radius: 50%;
+border: 1px solid #ccc;
+}
+.item-menu-left h4{
+    font-family: 18px;
+}
